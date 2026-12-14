@@ -2,15 +2,15 @@
 	"folders": [
 		{
 			"name": "Lightroom MCP",
-			"path": "."
+			"path": ".."
 		},
 		{
 			"name": "MCP Server",
-			"path": "./mcp-server"
+			"path": "../mcp-server"
 		},
 		{
 			"name": "Lightroom Plugin",
-			"path": "./lightroom-plugin.lrplugin"
+			"path": "../lightroom-plugin.lrplugin"
 		}
 	],
 	"settings": {

@@ -55,3 +55,6 @@ GEMINI.md
 /scripts/agent_memory/
 /scripts/skill_harness/
 /preview_tests/
+
+# Editor workspace files at the root stay local (the shared one is in .vscode/)
+/*.code-workspace
