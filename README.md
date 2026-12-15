@@ -55,8 +55,8 @@ The MCP server handles starting the Broker automatically.
    {
      "mcpServers": {
        "lightroom": {
-         "command": "d:/Projects/lightroom-classic-mcp/mcp-server/.venv/Scripts/python.exe",
-         "args": ["d:/Projects/lightroom-classic-mcp/mcp-server/server.py"]
+         "command": "C:/path/to/lightroom-classic-mcp/mcp-server/.venv/Scripts/python.exe",
+         "args": ["C:/path/to/lightroom-classic-mcp/mcp-server/server.py"]
        }
      }
    }
