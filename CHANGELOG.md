@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The 16 px app icon and favicon are redrawn on the pixel grid, so the sliders stay sharp in tabs and the notification area.
+
 ### Removed
 - The plug-in's socket fallback and the broker's socket server on port 8086, plus the unused `HttpHandler.lua`. The plug-in now uses HTTP polling only and reconnects within about 2 s after the broker restarts.
 
