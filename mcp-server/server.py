@@ -46,12 +46,20 @@ try:
 except ImportError:
     HAS_PILLOW = False
 
-# Try to import rawpy for RAW file preview extraction
+# Try to import rawpy for RAW file preview extraction. It imports numpy, whose OpenBLAS library reserves
+# about 30 MB for each processor thread when it loads. This server does no matrix math, so one thread is
+# enough. OpenBLAS reads the variable only then; it is removed again, because the broker inherits the environment.
+_blas_threads_unset = "OPENBLAS_NUM_THREADS" not in os.environ
+if _blas_threads_unset:
+    os.environ["OPENBLAS_NUM_THREADS"] = "1"
 try:
     import rawpy
     HAS_RAWPY = True
 except ImportError:
     HAS_RAWPY = False
+finally:
+    if _blas_threads_unset:
+        del os.environ["OPENBLAS_NUM_THREADS"]
 
 # RAW file extensions supported by rawpy
 RAW_EXTENSIONS = {

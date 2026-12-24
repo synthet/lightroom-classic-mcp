@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- The MCP server no longer reserves memory for numpy's math threads, about 480 MB per session on a PC with 16 processor threads. A value of `OPENBLAS_NUM_THREADS` that you set yourself is kept.
+
 ### Changed
 - The 16 px app icon and favicon are redrawn on the pixel grid, so the sliders stay sharp in tabs and the notification area.
 
