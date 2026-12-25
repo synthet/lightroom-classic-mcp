@@ -1,4 +1,6 @@
-# Lightroom MCP
+<img src="assets/icon-256.png" width="96" height="96" alt="Lightroom Classic MCP icon">
+
+# Lightroom Classic MCP
 
 Bridge between [Adobe Lightroom Classic](https://www.adobe.com/products/photoshop-lightroom-classic.html) and AI agents via the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP). Enables automated photo management, metadata editing, and catalog operations from Cursor and other MCP-capable clients.
 
